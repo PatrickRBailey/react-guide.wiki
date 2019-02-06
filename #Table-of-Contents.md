@@ -9,4 +9,4 @@
 ### [ES6](https://github.com/PatrickRBailey/indecision/wiki/ES6)
 ### [WebPack](https://github.com/PatrickRBailey/indecision/wiki/WebPack)
 ### [Styles](https://github.com/PatrickRBailey/indecision/wiki/Styles)
-### [Redux] (https://github.com/PatrickRBailey/react-guide/wiki/Redux)
+### [Redux](https://github.com/PatrickRBailey/react-guide/wiki/Redux)
